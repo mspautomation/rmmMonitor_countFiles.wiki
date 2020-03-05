@@ -1,4 +1,8 @@
-EXAMPLE - replace the link within your Monitor with a link to your company or customer SOP for best support experience - for you and your customer.
+**EXAMPLE PAGE hrr... SOP - replace the link within your Monitor with a link to your company or customer SOP for best support experience - for you and your customer.**
+Use the parameter mspSOP within your Datto RMM Monitor for modifying that target.
+
+***
+
 
 
 
