@@ -8,4 +8,5 @@
 ## Installation
 
 ## Configuration
-![](doc/monitor-details-ticket.png)
+![Configure Monitoring Trigger](https://github.com/mspautomation/rmmMonitor_countFiles/blob/master/doc/monitor-details-trigger.png)
+![Ticket Creation ](https://github.com/mspautomation/rmmMonitor_countFiles/blob/master/doc/monitor-details-ticket.png)
