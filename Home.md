@@ -6,6 +6,6 @@
 
 # datto RMM Component
 ## Installation
-If you impo
-## Configuration
 
+## Configuration
+![](doc/monitor-details-ticket.png)
