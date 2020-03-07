@@ -1,4 +1,13 @@
-# Monitoring Results
+# Idea / Purpose
+Monitor the Count of file in a directory on any server. 
+
+Examples:
+* Transfer between GDI Warenwirtschaft (ERP) and m-files (xml and pdf files)
+* Inbox of any DMS folder (ELOoffice, ELOprofessional, ...) to be aware of to big backlogs in processing incoming documents
+* Any Directory with Logfiles
+
+
+## Monitoring Results
 ![Results displayed in datto RMM](https://github.com/mspautomation/rmmMonitor_countFiles/blob/master/doc/monitor-realtime-countfiles.png)
 
 # Requirements
