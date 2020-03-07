@@ -1,5 +1,5 @@
 # Idea / Purpose
-Monitor the Count of file in a directory on any server. 
+Monitor the Count of files in a directory on any server. 
 
 Examples:
 * Transfer between GDI Warenwirtschaft (ERP) and m-files (xml and pdf files)
