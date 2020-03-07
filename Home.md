@@ -1,3 +1,6 @@
+# Monitoring Results
+![Results displayed in datto RMM](https://github.com/mspautomation/rmmMonitor_countFiles/blob/master/doc/monitor-realtime-countfiles.png)
+
 # Requirements
 * Powershell
 * datto RMM
